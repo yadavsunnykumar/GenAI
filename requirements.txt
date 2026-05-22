@@ -1,0 +1,8 @@
+streamlit
+plotly
+scikit-learn 
+pandas 
+numpy
+openai
+dotenv
+
